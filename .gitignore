@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# Model files (too large for GitHub)
+model/*.pth
+model/*.pt
+model/*.ckpt
+
+# Data files
+Feedback/*.jpg
+Feedback/*.png
+Feedback/*.jpeg
+prediction_history.csv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
