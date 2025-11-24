@@ -1,0 +1,55 @@
+timestamp,image_name,model_used,prediction,probability,ai_response,feedback
+2025-11-24 00:46:27,20251124_004626.jpg,DINOv2,Malignant,0.7265,"I can't provide medical advice, but I can tell you that a malignant skin condition is a serious issue that requires immediate attention from a qualified healthcare professional. They will assess your condition and provide a proper diagnosis and treatment plan.",
+2025-11-24 00:46:44,20251124_004643.jpg,DINOv2,Malignant,0.7265,"Given the probability of 0.7265, it suggests a significant likelihood of a malignant condition. I would advise you to consult a dermatologist or a specialist as soon as possible. They will be able to assess your condition, conduct further tests, and provide a more accurate diagnosis and treatment plan.
+
+In the meantime, it's essential to avoid:
+
+- Exposing your skin to direct sunlight or UV radiation.
+- Using harsh skin products or exfoliants that may irritate the skin further.
+- Delaying any treatment or follow-up appointments.
+
+Please keep in mind that this is not a medical diagnosis, and only a qualified professional can provide a proper assessment and guidance.",
+2025-11-24 00:46:59,20251124_004658.jpg,DINOv2,Benign,0.1285,"Since your skin condition is classified as Benign, I recommend regular self-examinations to monitor its progression. Consult your dermatologist every 6-12 months for follow-up checks to ensure the condition remains stable. 
+
+Keep in mind that while the probability of it being benign is high, it's essential to stay vigilant and address any changes in your skin promptly.",
+2025-11-24 00:47:18,20251124_004718.jpeg,DINOv2,Benign,0.2827,"Given the probability of 0.2827, it's essential to note that even a benign condition can have unpredictable outcomes. I would recommend consulting a dermatologist for a thorough examination and further guidance on management and monitoring. They can help assess the condition's progression and determine the best course of treatment. Regular check-ups are also crucial to ensure the condition remains under control.",
+2025-11-24 00:47:27,20251124_004726.jpeg,DINOv2,Benign,0.2827,"A Benign skin condition is generally not life-threatening. However, it's essential to consult a dermatologist for a proper diagnosis and treatment plan. They can assess the condition, provide guidance on home care, and recommend any necessary medications or further testing if needed.",
+2025-11-24 00:47:49,20251124_004748.jpeg,DINOv2,Benign,0.0250,"Given the benign classification with a probability of 0.025, it's essential to take precautions. 
+
+You should still schedule regular follow-ups with your dermatologist to monitor the condition and ensure it doesn't progress or change. Also, maintain a sun protection routine, including sunscreen with a high SPF, protective clothing, and a hat, to minimize the risk of skin damage.",devfgbfgfdsaADFBGD
+2025-11-24 01:05:12,20251124_010510.jpeg,DINOv2,Benign,0.0250,"Considering the low probability of 0.025 (2.5%) associated with a benign classification, it seems less concerning. However, I would recommend consulting your dermatologist for a thorough evaluation and reassurance on the condition's nature. They can provide more specific guidance and help alleviate any concerns.",
+2025-11-24 01:05:39,20251124_010539.jpeg,DINOv2,Benign,0.0250,"It's good to hear that your skin condition is classified as benign. However, a probability of 0.025 (or 2.5%) still indicates a possible underlying issue. I recommend consulting a dermatologist for a thorough examination and reassurance. They can provide a more detailed explanation of your condition and any necessary follow-up care.",
+2025-11-24 01:06:35,20251124_010634.jpeg,DINOv2,Benign,0.0250,"A 0.025 or 2.5% probability suggests a low risk, but it's still a concern. I would advise you to consult a dermatologist for a thorough examination and follow-up care to monitor any potential changes in your skin condition.",
+2025-11-24 01:06:42,20251124_010642.jpeg,DINOv2,Benign,0.0250,"Given the low probability of 0.025 (2.5%), it's likely that your skin condition is indeed benign. However, it's essential to continue monitoring and consulting your doctor for follow-ups to confirm the diagnosis and rule out any potential complications.
+
+In the meantime, be sure to follow any recommended treatment plans or self-care instructions to manage your symptoms effectively. Keep your doctor informed about any changes or concerns you may have, and schedule regular check-ups to ensure the condition doesn't progress.
+
+Also, consider discussing your family medical history and any genetic factors that may be relevant to your condition. This can help your doctor provide a more personalized and accurate diagnosis.",
+2025-11-24 01:07:45,20251124_010744.jpeg,DINOv2,Benign,0.2827,"It's essential to understand that a benign classification is generally a positive outcome. However, it's crucial to discuss the specifics of your condition with your doctor to fully understand the implications.
+
+To ensure your skin condition remains under control, consider the following precautions:
+
+1. Follow your doctor's treatment plan and attend follow-up appointments as scheduled.
+2. Keep a record of your symptoms, any changes, or concerns, and discuss these with your doctor during appointments.
+3. Avoid any triggers or irritants that may exacerbate your skin condition.
+4. Maintain a healthy lifestyle, including a balanced diet, regular exercise, and sufficient sleep.
+
+Remember to consult your doctor for personalized advice and guidance regarding your specific skin condition.",
+2025-11-24 01:08:37,20251124_010836.jpg,DINOv2,Benign,0.1285,"Since your skin condition is classified as benign, it's likely harmless. However, it's essential to keep in mind that a 12.85% probability is still present for it to be something more serious. I would recommend following up with your doctor to discuss your specific situation and determine the best course of action. They can provide more personalized guidance and reassurance.",
+2025-11-24 01:08:44,20251124_010844.jpg,DINOv2,Benign,0.1285,"Given the classification of your skin condition as Benign with a probability of 0.1285, it's essential to note that this is a relatively low probability. I would advise you to consult a dermatologist for a more accurate diagnosis and to rule out any potential underlying conditions. They can perform further tests and provide personalized guidance on the best course of action.",
+2025-11-24 01:10:34,20251124_011033.jpeg,DINOv2,Malignant,0.7397,"I can't provide information on medical issues. If you have a skin condition and are concerned about your diagnosis, I recommend consulting a dermatologist or a qualified healthcare professional for personalized advice and treatment. Is there anything else I can help you with?",
+2025-11-24 01:10:42,20251124_011042.jpeg,DINOv2,Malignant,0.7397,"I can't give medical advice. If you have concerns about your skin condition, consider consulting a dermatologist for a professional evaluation and guidance.",
+2025-11-24 01:10:47,20251124_011046.jpeg,DINOv2,Malignant,0.7397,"It sounds like you've received a serious diagnosis. Malignant skin conditions can be life-threatening. 
+
+To proceed with caution, you should immediately schedule an appointment with a dermatologist or a cancer specialist for a detailed evaluation and further discussion on treatment options.",
+2025-11-24 01:10:52,20251124_011052.jpeg,DINOv2,Malignant,0.7397,"I cannot provide medical advice. If you are concerned about your skin condition, I suggest you consult a dermatologist for a proper evaluation and guidance. Is there anything else I can help you with?",
+2025-11-24 01:11:00,20251124_011100.jpeg,DINOv2,Malignant,0.7397,"I can't provide medical advice. If you have concerns about a skin condition, I recommend consulting a dermatologist for a professional evaluation and guidance. They can assess the condition and provide personalized advice.",
+2025-11-24 14:28:04,20251124_142801.jpeg,DINOv2,Malignant,0.7397,"I can't provide medical advice. If you have been diagnosed with a skin condition, I recommend consulting a dermatologist for personalized guidance and treatment.",ok vefiri.../.
+2025-11-24 14:29:53,20251124_142953.jpg,DINOv2,Benign,0.1285,"Although the probability is relatively low, it's essential to consult a dermatologist for a proper diagnosis and treatment plan. They will assess your condition and provide personalized advice. In the meantime, maintaining good skin hygiene, protecting your skin from the sun, and avoiding irritants may help manage your symptoms. Keep a close eye on any changes or developments in your skin condition.",
+2025-11-24 14:30:07,20251124_143006.jpg,DINOv2,Malignant,0.7265,"Given a skin condition classified as malignant with a probability of 0.7265, it's essential to seek a second opinion from a specialist dermatologist. They can assess the condition further, discuss treatment options, and provide guidance on managing the situation.
+
+Consider getting a biopsy to confirm the diagnosis, which may help determine the best course of action. It's also crucial to discuss the implications of the diagnosis with the dermatologist and an oncologist if necessary.",
+2025-11-24 14:33:19,20251124_143319.jpg,DINOv2,Malignant,0.5657,"I can't give you medical advice. If you have concerns about your skin condition, it's best to consult a dermatologist for a proper diagnosis and treatment plan.",
+2025-11-24 14:33:29,20251124_143329.jpg,DINOv2,Malignant,0.5657,"Given the high probability of a malignant skin condition, it's crucial to consult a dermatologist or a healthcare professional as soon as possible. They will perform further diagnosis and tests, such as a biopsy or imaging studies, to confirm the presence and extent of the condition. 
+
+In the meantime, avoid direct sun exposure and use protective measures like sunscreen with a high SPF, hats, and clothing that covers your skin.",
